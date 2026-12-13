@@ -23,10 +23,10 @@ test('/hi only asks to open /here in the phone browser', () => {
   assert.match(bridge, /instagram:\/\/extbrowser/);
 });
 
-test('/here shows the photo and leads to the test video', () => {
+test('/here shows the photo and leads to bouncy.ai/LucyBorlini', () => {
   const here = read('src/pages/here.astro');
   assert.match(here, /ProfileCard second=\{true\}/);
-  assert.match(here, /const destination = 'https:\/\/www\.youtube\.com\/watch\?v=dQw4w9WgXcQ';/);
+  assert.match(here, /const destination = 'https:\/\/bouncy\.ai\/LucyBorlini';/);
   assert.match(here, /href=\{destination\}/);
   assert.match(here, /canonicalPath="\/here"/);
   assert.match(here, /privacyHref="\/policy"/);
@@ -35,7 +35,7 @@ test('/here shows the photo and leads to the test video', () => {
 
 test('pages and privacy page name no platform', () => {
   const text = ['src/pages/hi.astro', 'src/pages/here.astro', 'src/pages/policy.astro', 'src/components/NeutralPrivacy.astro', 'src/components/ProfileCard.astro', 'src/components/Layout.astro', 'src/components/Footer.astro'].map(read).join('\n')
-    .replaceAll('https://www.youtube.com/watch?v=dQw4w9WgXcQ', '');
+    .replaceAll('https://bouncy.ai/LucyBorlini', '');
   assert.doesNotMatch(text, /SocialIcons|instagram|tiktok|snapchat|bouncy|fanvue|vercel\b(?!\/insights)|youtube/i);
 });
 
