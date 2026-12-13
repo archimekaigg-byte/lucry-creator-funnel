@@ -1,0 +1,19 @@
+{
+  "nome": "Lucrezia",
+  "handle": "",
+  "bio": "",
+  "foto_a": "/lucrezia.jpg",
+  "foto_b": "/lucrezia.jpg",
+  "badge_verificato": false,
+  "testo_bottone_2": "chat with me",
+  "testo_pagina_2": "More of my content. Tap below to chat with me.",
+  "colori": {
+    "sfondo": "#0a0a0a",
+    "testo": "#ffffff",
+    "secondario": "#9a9a9a",
+    "copyright": "#6b6b6b",
+    "superficie": "#121212"
+  },
+  "dominio": "https://lucry.online",
+  "apri_nel_browser": true
+}
