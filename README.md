@@ -1,4 +1,4 @@
-# Lucrezia link in bio
+# Lucy link in bio
 
 Production: https://lucry.online (routes `/hi`, `/here`, `/policy`; `/` redirects to `/hi`).
 
